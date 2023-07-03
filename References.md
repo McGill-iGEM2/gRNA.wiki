@@ -6,6 +6,8 @@ For the guide designs, I suggest you start straight from the TCGA maf files.
 RNA Structure Prediction Tool (mfold) 
 > http://www.unafold.org/mfold/software/download-mfold.php
 
+[Finding GC Content](https://support.snapgene.com/hc/en-us/articles/10383813095700-Show-a-Plot-of-GC-Content)
+
 ## Papers
 [CRISPR–Cas9 gRNA efficiency prediction: an overview of predictive tools and the role of deep learning](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023298/)
 
@@ -36,4 +38,3 @@ Factors Affecting gRNA Efficiency (non-exhaustive)
   - U’s in the seed region (3’ end of gRNA target sequence / upstream of PAM)
 
 [List of useful bio python libraries](https://docs.google.com/document/d/1fVbfN1KPCuSS0somB7ZAgOsWQLwItM0muRn-RHVeKMo/edit#heading=h.4dy7shukcmjo)
-
