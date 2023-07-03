@@ -9,7 +9,7 @@ RNA Structure Prediction Tool (mfold)
 ## Papers
 [CRISPR–Cas9 gRNA efficiency prediction: an overview of predictive tools and the role of deep learning](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023298/)
 
-[Enhancing CRISPR-Cas9 gRNA efficiency prediction by data integration and deep learning](https://www.nature.com/articles/s41467-021-23576-0](https://www.nature.com/articles/s41467-021-23576-0)
+[Enhancing CRISPR-Cas9 gRNA efficiency prediction by data integration and deep learning](https://www.nature.com/articles/s41467-021-23576-0)
 
 [A machine learning approach to identify the importance of novel features for CRISPR/Cas9 activity prediction](https://www.mdpi.com/2218-273X/12/8/1123)
 
