@@ -35,6 +35,5 @@ Factors Affecting gRNA Efficiency (non-exhaustive)
   - GGGG tetrad → results in hairpin loop
   - U’s in the seed region (3’ end of gRNA target sequence / upstream of PAM)
 
-[List of useful bio python libraries]
-(https://docs.google.com/document/d/1fVbfN1KPCuSS0somB7ZAgOsWQLwItM0muRn-RHVeKMo/edit#heading=h.4dy7shukcmjo)
+[List of useful bio python libraries](https://docs.google.com/document/d/1fVbfN1KPCuSS0somB7ZAgOsWQLwItM0muRn-RHVeKMo/edit#heading=h.4dy7shukcmjo)
 
